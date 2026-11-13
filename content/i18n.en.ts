@@ -25,13 +25,13 @@ export const en: Dictionary = {
     m2: "Frontend interfaces & UI implementation",
     m3: "AI-assisted operations & automation",
 
-    available: "Available for roles, freelance and selected collaborations",
+    available: "Open to freelance projects, consulting work and select full-time roles",
   },
 
   nav: {
     about: "About",
     work: "Work",
-    services: "Capabilities",
+    services: "Services",
     process: "Process",
     contact: "Contact",
     processCta: "Process",
@@ -68,20 +68,29 @@ export const en: Dictionary = {
         meta: "AI workflows · Lead qualification · Sales operations",
         status: "ACTIVE DEVELOPMENT",
         description:
-          "A product-oriented workflow system designed for real estate sales operations. ROMIA combines conversational AI, lead qualification logic, appointment classification and follow-up workflows to support sales teams and improve client handling across digital channels.",
+          "A product-oriented workflow system designed for real estate sales operations. ROMIA combines conversational AI, lead qualification logic, appointment classification and follow-up workflows to support sales teams and improve client handling across digital channels. Live results: +40% qualification rate, <2s system latency.",
           href: "https://romia.io",
 
       },
       {
         id: "amazon-fba",
-        name: "Amazon FBA Operations — sourcing & logistics system",
-        meta: "Product operations · Internal OS · Logistics workflows",
+        name: "Amazon FBA Operations — sourcing & logistics",
+        meta: "Product operations · Supply chain · Brand strategy",
         status: "ACTIVE BUSINESS CASE",
         description:
-          "End-to-end operation of a private-label Amazon FBA product — the DV180, Magnetic Dryer Vent Connector Kit: supplier research and coordination, sample evaluation, multi-warehouse shipment management, and an internal system (Commerce OS) built with Next.js + Prisma + PostgreSQL to track inventory, costs, PPC campaigns, and margins in real time.",
+          "End-to-end operation of a private-label Amazon FBA product — the DV180, Magnetic Dryer Vent Connector Kit: supplier research and coordination, sample evaluation, multi-warehouse shipment management, compliance and brand strategy.",
         href: "https://ninancommerce.com",
         image: "/work/NinanCommerce-Desktop.webp",
         previews: [{ src: "/work/NinanCommerce-responsive.webp", alt: "Responsive Preview" }],
+      },
+      {
+        id: "ninan-os",
+        name: "NINAN OS — real-time operations command center",
+        meta: "Next.js · PostgreSQL · Prisma · Live dashboards",
+        status: "ACTIVE DEVELOPMENT",
+        description:
+          "An internal operations system built to track a full FBA supply chain in real time — products, suppliers, inventory, shipments, PPC and finance in a single dashboard. Built with Next.js, Prisma and PostgreSQL.",
+        href: "https://ninancommerce.com",
       },
 
       {
@@ -121,9 +130,9 @@ export const en: Dictionary = {
   },
 
   services: {
-    kicker: "CAPABILITIES",
-    title: "Where I bring the most value",
-    intro: "I work best at the intersection of product, frontend, automation and business execution — especially for startups and growing digital teams.",
+    kicker: "SERVICES",
+    title: "Systems that pay for themselves",
+    intro: "I design and build the operational systems that let lean teams scale — without adding headcount. From process automation to full-stack internal tools.",
     howItWorks: {
       kicker: "HOW I WORK",
       bullets: [
@@ -135,40 +144,43 @@ export const en: Dictionary = {
     },
     blocks: [
       {
-        title: "Product systems & startup workflows",
-        time: "PRODUCT",
-        desc: "Product-oriented thinking across digital workflows, operational systems and early-stage execution.",
+        title: "Operations Systems Audit",
+        time: "1 WEEK · FROM €500",
+        desc: "I map how your business actually runs — not how it's supposed to run. You get a clear picture of where time and money leak, plus a prioritized action plan.",
         bullets: [
-          "User flows, product structure and MVP logic",
-          "Sales, onboarding and operational workflows",
-          "Clear execution between idea, system and delivery",
+          "Full process mapping across your core workflows",
+          "Bottleneck and inefficiency diagnosis",
+          "Automation opportunity report with ROI estimates",
+          "1 strategy call to walk through findings",
         ],
-        cta: "View systems",
+        cta: "Book an audit",
       },
       {
-        title: "Frontend interfaces & UI implementation",
-        time: "FRONTEND",
-        desc: "Modern frontend implementation for websites, interfaces and digital product experiences.",
+        title: "Automation Sprint",
+        time: "2–3 WEEKS · FROM €1,400",
+        desc: "I build and deploy the automations that remove your team's most repetitive work — using n8n, Make, and AI agents.",
         bullets: [
-          "Next.js, React, TypeScript and Tailwind",
-          "Responsive layouts with clear hierarchy",
-          "Production-ready UI and performance fundamentals",
-        ],
-        cta: "View projects",
-      },
-      {
-        title: "AI-assisted workflows & automation",
-        time: "AI / OPS",
-        desc: "Workflow thinking around automation, lead qualification, follow-ups and operational support.",
-        bullets: [
-          "AI-assisted customer interaction flows",
-          "Lead qualification and classification logic",
-          "Automation systems for sales and operations",
+          "Workflow automation design and implementation",
+          "AI-assisted processes (lead qualification, follow-ups, data sync)",
+          "Integration between your existing tools (CRM, WhatsApp, email, spreadsheets)",
+          "Documentation and handoff so your team runs it independently",
         ],
         cta: "View ROMIA",
       },
+      {
+        title: "Custom Internal Systems",
+        time: "SCOPED PROJECT · FROM €2,500",
+        desc: "When off-the-shelf software doesn't fit, I build the internal tool your business actually needs — from dashboards to full operational platforms.",
+        bullets: [
+          "Custom dashboards and internal tools (Next.js, PostgreSQL)",
+          "Real-time tracking: inventory, finance, production or sales",
+          "Role-based access for teams and partners",
+          "Built to scale as your business grows",
+        ],
+        cta: "View systems",
+      },
     ],
-    close: "I'm interested in roles and collaborations across product, business development, marketing technology, startup operations and frontend/product execution.",
+    close: "Not sure where to start? The audit is designed to answer exactly that.",
   },
 
   process: {
@@ -224,21 +236,21 @@ export const en: Dictionary = {
     },
     contact: {
       email: "cesarpumayalla@ninan-studio.com",
-      location: "Berlin, Germany · Available for Germany / EU · Full-time / Contract / Freelance",
+      location: "Berlin, Germany · Working with clients across Germany / EU · Freelance & Contract",
     },
     bottom: "© 2026 Cesar Pumayalla — Ninan Studio.",
   },
 
   contact: {
     kicker: "CONTACT",
-    title: "Let's discuss the right fit",
-    body: "For roles, freelance work, business development, product collaborations or selected digital projects, feel free to reach out with brief context.",
+    title: "Let's fix what's costing you time",
+    body: "Whether it's a messy process, a workflow that doesn't scale, or a system you need built from scratch — tell me briefly what's going on and I'll get back to you within 24–48h.",
     ctaEmail: "Email",
     ctaWhatsapp: "WhatsApp",
     form: {
       name: "Name",
       email: "Email",
-      details: "Message / role details",
+      details: "Message / project details",
       submit: "Send",
     },
     footerNote: "Berlin · EN / DE / ES · Response time: 24–48h",

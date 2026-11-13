@@ -154,10 +154,8 @@ export default function Services() {
                             </ul>
                           ) : null}
                           {b.cta && (
-
                             <a
-                            
-                              href={`/${lang}#work`}
+                              href={`/${lang}#${idx === 0 ? "contact" : "work"}`}
                               className="mt-5 inline-block text-[11px] uppercase tracking-[0.18em] text-black/60 underline underline-offset-4 transition hover:text-black"
                             >
                               {b.cta}

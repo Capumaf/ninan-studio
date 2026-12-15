@@ -209,7 +209,7 @@ export const de: Dictionary = {
       items: [
         { label: "ARBEITEN", href: "/de#work" },
         { label: "GITHUB", href: "https://github.com/Capumaf" },
-        { label: "LINKEDIN", href: "https://www.linkedin.com/in/cesarpumayalla/" },
+        { label: "LINKEDIN", href: "https://www.linkedin.com/company/ninan-studio/" },
         { label: "EMAIL", href: "mailto:cesarpumayalla@ninan-studio.com" },
       ],
     },

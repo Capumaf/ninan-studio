@@ -148,6 +148,15 @@ export default function Contact() {
                 >
                   {c.ctaWhatsapp}
                 </a>
+
+                <a
+                  href="https://www.linkedin.com/company/ninan-studio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[11px] font-medium tracking-[0.18em] uppercase underline underline-offset-4 text-black/60 hover:text-black transition"
+                >
+                  LinkedIn
+                </a>
               </div>
               <p className="text-[13px] leading-[1.7] text-black/35 mt-2">{c.footerNote}</p>
             </div>

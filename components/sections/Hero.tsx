@@ -72,7 +72,7 @@ export default function Hero() {
                 <span className="block">{h.t3}</span>
 
                 {h.t4 && (
-                  <span className="mt-3 block whitespace-nowrap text-[0.72em] font-[560] leading-[0.9] tracking-[-0.04em] text-black/25">
+                  <span className="mt-3 block text-balance text-[0.72em] font-[560] leading-[0.9] tracking-[-0.04em] text-black/25">
                     {h.t4}
                   </span>
                 )}

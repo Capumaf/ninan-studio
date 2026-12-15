@@ -48,6 +48,7 @@ export const en: Dictionary = {
     "Technology — Frontend systems built with Next.js, React and TypeScript.",
     "Product — User flows, MVP thinking and structured execution.",
     "Automation — AI-assisted workflows and operational efficiency.",
+    "AI Training — Writer & evaluator at Mercor on SaaS-focused projects, writing and reviewing training data for large language models.",
     "Operations — Processes, coordination and systems that support growth.",
   ],
 },
@@ -103,28 +104,6 @@ export const en: Dictionary = {
 },
 
 
-      {
-        id: "pp",
-        name: "P&P Remodeling — production website",
-        meta: "Next.js + TypeScript · Structured pages · Real deploy",
-        status: "SHIPPED",
-        description:
-          "A production website built with Next.js and TypeScript, designed around clear page structure, fast loading and readable content flow. Delivered with a maintainable component setup and deployed on Vercel.",
-        href: "https://www.pnp-remodeling.com/",
-        image: "/work/P&Premodeling-Desktop.webp",
-        previews: [{ src: "/work/P&Premodeling-responsive.webp", alt: "P&P Remodeling responsive preview" }],
-      },
-      {
-        id: "guillermo",
-        name: "Psychotherapy practice website",
-        meta: "Production delivery · Content structure · Accessibility details",
-        status: "SHIPPED",
-        description:
-          "A calm, content-led website designed to support clarity and trust. The implementation prioritizes readable typography, clean hierarchy and a structure prepared for SEO and long-term maintainability.",
-        href: "https://guillermo-rios.com",
-        image: "/work/Psychotherapy-Desktop.webp",
-        previews: [{ src: "/work/Psychotherapy-Mobile.webp", alt: "Psychotherapy mobile preview" }],
-      },
       
     ],
   },
@@ -252,6 +231,11 @@ export const en: Dictionary = {
       email: "Email",
       details: "Message / project details",
       submit: "Send",
+      sending: "Sending...",
+      sent: "Thank you — your message has been sent. I'll get back to you within 24–48h.",
+      required: "Please complete all fields before sending.",
+      invalidEmail: "Please enter a valid email address.",
+      error: "The message couldn't be sent. Please try again or write to me directly at",
     },
     footerNote: "Berlin · EN / DE / ES · Response time: 24–48h",
   },

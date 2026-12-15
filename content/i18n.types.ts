@@ -61,7 +61,10 @@ export type Dictionary = {
   contact: {
     kicker: string; title: string; body: string
     ctaEmail: string; ctaWhatsapp: string
-    form: { name: string; email: string; details: string; submit: string }
+    form: {
+      name: string; email: string; details: string; submit: string
+      sending: string; sent: string; required: string; invalidEmail: string; error: string
+    }
     footerNote: string
   }
 }

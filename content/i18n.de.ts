@@ -48,6 +48,7 @@ export const de: Dictionary = {
     "Technologie — Frontend-Systeme gebaut mit Next.js, React und TypeScript.",
     "Produkt — User Flows, MVP-Denken und strukturierte Umsetzung.",
     "Automatisierung — KI-gestützte Workflows und operative Effizienz.",
+    "KI-Training — Writer und Evaluator bei Mercor in SaaS-Projekten: Erstellung und Bewertung von Trainingsdaten für große Sprachmodelle.",
     "Operations — Prozesse, Koordination und Systeme, die Wachstum unterstützen.",
   ],
 },
@@ -103,28 +104,6 @@ export const de: Dictionary = {
 },
 
 
-      {
-        id: "pp",
-        name: "P&P Remodeling — Website in Produktion",
-        meta: "Next.js + TypeScript · Strukturierte Seiten · Reales Deployment",
-        status: "AUSGELIEFERT",
-        description:
-          "Eine Website in Produktion, gebaut mit Next.js und TypeScript, mit klarer Seitenstruktur, schneller Ladezeit und lesbarem Content-Flow. Geliefert mit wartbarer Komponentenstruktur und deployed auf Vercel.",
-        href: "https://www.pnp-remodeling.com/",
-        image: "/work/P&Premodeling-Desktop.webp",
-        previews: [{ src: "/work/P&Premodeling-responsive.webp", alt: "Responsive Vorschau P&P Remodeling" }],
-      },
-      {
-        id: "guillermo",
-        name: "Website für Psychotherapiepraxis",
-        meta: "Auslieferung in Produktion · Content-Struktur · Barrierefreiheit",
-        status: "AUSGELIEFERT",
-        description:
-          "Eine ruhige, inhaltsgeführte Website, die Klarheit und Vertrauen vermittelt. Die Umsetzung priorisiert lesbare Typografie, klare Hierarchie und eine Struktur, die auf SEO und langfristige Wartbarkeit ausgelegt ist.",
-        href: "https://guillermo-rios.com",
-        image: "/work/Psychotherapy-Desktop.webp",
-        previews: [{ src: "/work/Psychotherapy-Mobile.webp", alt: "Mobile Vorschau Psychotherapy" }],
-      },
       
     ],
   },
@@ -252,6 +231,11 @@ export const de: Dictionary = {
       email: "E-Mail",
       details: "Nachricht / Projektdetails",
       submit: "Senden",
+      sending: "Wird gesendet...",
+      sent: "Danke — deine Nachricht wurde gesendet. Ich melde mich innerhalb von 24–48h.",
+      required: "Bitte fülle alle Felder aus.",
+      invalidEmail: "Bitte gib eine gültige E-Mail-Adresse ein.",
+      error: "Die Nachricht konnte nicht gesendet werden. Versuch es erneut oder schreib mir direkt an",
     },
     footerNote: "Berlin · EN / DE / ES · Antwortzeit: 24–48h",
   },

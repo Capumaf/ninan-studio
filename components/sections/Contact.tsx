@@ -1,20 +1,16 @@
 "use client"
 
-import { useId, useMemo, useState } from "react"
+import { useId, useState } from "react"
 import { motion, useReducedMotion } from "framer-motion"
 import { useI18n } from "@/components/i18n/I18nProvider"
 
 const EMAIL_TO = "cesarpumayalla@ninan-studio.com"
-
-function buildMailto(params: { to: string; subject: string; body: string }) {
-  const { to, subject, body } = params
-  return `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
-}
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 const ease: [number, number, number, number] = [0.16, 1, 0.3, 1]
 
 export default function Contact() {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const c = t.contact
 
   const nameId = useId()
@@ -26,6 +22,8 @@ export default function Contact() {
   const [message, setMessage] = useState("")
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
   const [feedback, setFeedback] = useState("")
+  const [website, setWebsite] = useState("") // honeypot
+  const [startedAt] = useState(() => Date.now())
 
   const reduce = useReducedMotion()
 
@@ -48,41 +46,49 @@ export default function Contact() {
 
     if (!trimmedName || !trimmedEmail || !trimmedMessage) {
       setStatus("error")
-      setFeedback("Please complete all fields before sending.")
+      setFeedback(c.form.required)
+      return
+    }
+
+    if (!EMAIL_RE.test(trimmedEmail)) {
+      setStatus("error")
+      setFeedback(c.form.invalidEmail)
       return
     }
 
     setStatus("sending")
     setFeedback("")
 
-    const subject = `Portfolio inquiry — ${trimmedName}`
-    const body = `Name: ${trimmedName}\nEmail: ${trimmedEmail}\n\nMessage:\n${trimmedMessage}`
-
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: trimmedName, email: trimmedEmail, message: trimmedMessage }),
+        body: JSON.stringify({
+          name: trimmedName,
+          email: trimmedEmail,
+          message: trimmedMessage,
+          lang,
+          website,
+          elapsed: Date.now() - startedAt,
+        }),
       })
 
       const data = await res.json().catch(() => ({}))
 
       if (!res.ok || data?.success !== true) {
         setStatus("error")
-        setFeedback("Couldn't send via the form. Please try again or email me directly.")
-        window.location.href = buildMailto({ to: EMAIL_TO, subject, body })
+        setFeedback(c.form.error)
         return
       }
 
       setStatus("sent")
-      setFeedback("Thank you — your message has been sent. I'll get back to you as soon as possible.")
+      setFeedback(c.form.sent)
       setName("")
       setEmail("")
       setMessage("")
     } catch {
       setStatus("error")
-      setFeedback("Couldn't send via the form. Please try again or email me directly.")
-      window.location.href = buildMailto({ to: EMAIL_TO, subject, body })
+      setFeedback(c.form.error)
     }
   }
 
@@ -150,7 +156,7 @@ export default function Contact() {
           {/* RIGHT — form */}
           <motion.form
             onSubmit={onSubmit}
-            className="space-y-6 max-w-[480px]"
+            className="relative space-y-6 max-w-[480px]"
             initial={reduce ? { opacity: 1 } : { opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={vp}
@@ -210,17 +216,39 @@ export default function Contact() {
               />
             </div>
 
+            {/* Honeypot: hidden from people, bots fill it in */}
+            <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+              <label>
+                Website
+                <input
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={website}
+                  onChange={(e) => setWebsite(e.target.value)}
+                />
+              </label>
+            </div>
+
             <button
               type="submit"
               disabled={status === "sending"}
               className="text-[11px] font-medium tracking-[0.18em] uppercase underline underline-offset-4 text-black/80 hover:text-black transition disabled:opacity-50"
             >
-              {status === "sending" ? "Sending..." : c.form.submit}
+              {status === "sending" ? c.form.sending : c.form.submit}
             </button>
 
             {feedback && (
               <p aria-live="polite" className="text-sm leading-[1.7] text-black/60">
                 {feedback}
+                {status === "error" && feedback === c.form.error && (
+                  <>
+                    {" "}
+                    <a href={`mailto:${EMAIL_TO}`} className="underline underline-offset-4 hover:text-black">
+                      {EMAIL_TO}
+                    </a>
+                  </>
+                )}
               </p>
             )}
           </motion.form>

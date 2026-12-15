@@ -48,6 +48,7 @@ export const es: Dictionary = {
     "Tecnología — Sistemas frontend construidos con Next.js, React y TypeScript.",
     "Producto — Flujos de usuario, pensamiento MVP y ejecución estructurada.",
     "Automatización — Flujos de trabajo asistidos por IA y eficiencia operativa.",
+    "Entrenamiento de IA — Writer y evaluador en Mercor en proyectos de SaaS, redactando y revisando datos de entrenamiento para modelos de lenguaje.",
     "Operaciones — Procesos, coordinación y sistemas que soportan el crecimiento.",
   ],
 },
@@ -103,28 +104,6 @@ export const es: Dictionary = {
 },
 
 
-      {
-        id: "pp",
-        name: "P&P Remodeling — sitio web en producción",
-        meta: "Next.js + TypeScript · Páginas estructuradas · Despliegue real",
-        status: "ENTREGADO",
-        description:
-          "Un sitio web en producción construido con Next.js y TypeScript, diseñado con estructura de página clara, carga rápida y flujo de contenido legible. Entregado con una configuración de componentes mantenible y desplegado en Vercel.",
-        href: "https://www.pnp-remodeling.com/",
-        image: "/work/P&Premodeling-Desktop.webp",
-        previews: [{ src: "/work/P&Premodeling-responsive.webp", alt: "Vista responsive de P&P Remodeling" }],
-      },
-      {
-        id: "guillermo",
-        name: "Sitio web de práctica de psicoterapia",
-        meta: "Entrega en producción · Estructura de contenido · Detalles de accesibilidad",
-        status: "ENTREGADO",
-        description:
-          "Un sitio web calmado y centrado en contenido, diseñado para transmitir claridad y confianza. La implementación prioriza tipografía legible, jerarquía limpia y una estructura preparada para SEO y mantenibilidad a largo plazo.",
-        href: "https://guillermo-rios.com",
-        image: "/work/Psychotherapy-Desktop.webp",
-        previews: [{ src: "/work/Psychotherapy-Mobile.webp", alt: "Vista móvil de Psychotherapy" }],
-      },
       
     ],
   },
@@ -252,6 +231,11 @@ export const es: Dictionary = {
       email: "Email",
       details: "Mensaje / detalles del proyecto",
       submit: "Enviar",
+      sending: "Enviando...",
+      sent: "Gracias — tu mensaje fue enviado. Te respondo en 24–48h.",
+      required: "Completa todos los campos antes de enviar.",
+      invalidEmail: "Introduce un email válido.",
+      error: "No se pudo enviar el mensaje. Inténtalo de nuevo o escríbeme directamente a",
     },
     footerNote: "Berlín · EN / DE / ES · Tiempo de respuesta: 24–48h",
   },

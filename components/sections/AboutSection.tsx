@@ -41,7 +41,7 @@ export default function AboutSection({ a }: Props) {
             <h2 className="text-[26px] leading-[1.8] text-black/70 max-w-[44ch] mb-10">
             <TextReveal text={a.title} delay={0.1} />
             </h2>
-            <p className="text-[15px] leading-[1.6] tracking-[-0.01em] font-light text-black mt-4 text-right">
+            <p className="text-[15px] leading-[1.6] tracking-[-0.01em] font-light text-black mt-4 mb-12 lg:mb-0 text-right">
               {a.p1}
             </p>
           </motion.div>
